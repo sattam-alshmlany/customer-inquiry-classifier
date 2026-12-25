@@ -2,6 +2,8 @@
 
 A small web app that reads an Arabic customer inquiry, predicts its type and suggests a reply for an employee to review.
 
+**Try it:** https://sattam-inquiry-classifier.streamlit.app
+
 **Types:** login, contracts, salaries, complaints, general questions.
 
 ## Why
