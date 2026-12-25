@@ -50,4 +50,4 @@ Measure the accuracy with `python evaluate.py`. To run the tests, install `pytes
 | `data.csv` | Example sentences and their types |
 | `replies.py` | Suggested replies |
 
-Built with the help of an AI assistant (Claude).
+Built with the help of AI.
